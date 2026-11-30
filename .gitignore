@@ -1,0 +1,25 @@
+# created by setup / at runtime
+.venv/
+tools/
+models/
+transcripts/
+__pycache__/
+*.zip
+
+# never commit recordings or transcripts (private interview data)
+*.mp3
+*.m4a
+*.wav
+*.ogg
+*.opus
+*.flac
+*.aac
+*.wma
+*.amr
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.srt
+* - transcript (*).txt
+* - IN PROGRESS.txt

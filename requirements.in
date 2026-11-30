@@ -1,0 +1,9 @@
+# Source for requirements.txt. Regenerate the Windows lock file with:
+#   uv pip compile --python-platform x86_64-pc-windows-msvc --python-version 3.12 \
+#       --no-header --no-annotate requirements.in -o requirements.txt
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+# PyAV 19 removed an option faster-whisper 1.2.1 relies on
+av>=18,<19
+# speaker recognition (pyannote + WeSpeaker models as ONNX, no PyTorch needed)
+sherpa-onnx
